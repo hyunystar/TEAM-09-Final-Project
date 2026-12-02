@@ -1,0 +1,1058 @@
+{
+  "streetview_0001.png": [
+    {
+      "box": [
+        1,
+        8,
+        451,
+        758
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        494,
+        1,
+        996,
+        811
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0002.png": [
+    {
+      "box": [
+        92,
+        56,
+        371,
+        629
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        453,
+        149,
+        625,
+        594
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0003.png": [
+    {
+      "box": [
+        278,
+        180,
+        493,
+        636
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        445,
+        27,
+        868,
+        701
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1206,
+        0,
+        1686,
+        839
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0004.png": [
+    {
+      "box": [
+        125,
+        205,
+        476,
+        616
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        687,
+        102,
+        989,
+        682
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1175,
+        44,
+        1507,
+        632
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0005.png": [
+    {
+      "box": [
+        115,
+        21,
+        521,
+        624
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        699,
+        52,
+        936,
+        610
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        960,
+        96,
+        1134,
+        599
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0006.png": [
+    {
+      "box": [
+        116,
+        81,
+        359,
+        633
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        612,
+        73,
+        893,
+        650
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1072,
+        90,
+        1368,
+        655
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0007.png": [
+    {
+      "box": [
+        46,
+        139,
+        469,
+        774
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        511,
+        272,
+        856,
+        698
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        889,
+        297,
+        1147,
+        711
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1170,
+        330,
+        1380,
+        712
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0008.png": [
+    {
+      "box": [
+        145,
+        0,
+        563,
+        630
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        722,
+        39,
+        1045,
+        591
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1190,
+        20,
+        1582,
+        666
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0009.png": [
+    {
+      "box": [
+        94,
+        79,
+        480,
+        739
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        884,
+        324,
+        1127,
+        702
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0010.png": [
+    {
+      "box": [
+        161,
+        42,
+        591,
+        697
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        881,
+        144,
+        1081,
+        701
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1152,
+        225,
+        1436,
+        687
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0011.png": [
+    {
+      "box": [
+        98,
+        124,
+        367,
+        585
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0012.png": [
+    {
+      "box": [
+        76,
+        359,
+        349,
+        810
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        334,
+        61,
+        875,
+        806
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        895,
+        20,
+        1442,
+        837
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0013.png": [
+    {
+      "box": [
+        142,
+        255,
+        512,
+        685
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        527,
+        317,
+        776,
+        717
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        742,
+        113,
+        1411,
+        727
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0014.png": [
+    {
+      "box": [
+        34,
+        5,
+        595,
+        689
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        664,
+        116,
+        981,
+        638
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1082,
+        172,
+        1347,
+        624
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1383,
+        149,
+        1780,
+        660
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0015.png": [
+    {
+      "box": [
+        54,
+        33,
+        695,
+        860
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        814,
+        0,
+        1601,
+        864
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0016.png": [
+    {
+      "box": [
+        53,
+        68,
+        717,
+        785
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0017.png": [
+    {
+      "box": [
+        44,
+        8,
+        520,
+        670
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        572,
+        15,
+        1077,
+        804
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1100,
+        46,
+        1594,
+        787
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1540,
+        184,
+        1891,
+        758
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0018.png": [
+    {
+      "box": [
+        426,
+        92,
+        820,
+        733
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        899,
+        44,
+        1350,
+        747
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1455,
+        94,
+        1899,
+        732
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        19,
+        86,
+        392,
+        708
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0019.png": [
+    {
+      "box": [
+        42,
+        8,
+        620,
+        774
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        680,
+        29,
+        1187,
+        785
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1288,
+        127,
+        1759,
+        722
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0020.png": [
+    {
+      "box": [
+        60,
+        18,
+        1124,
+        883
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1146,
+        243,
+        1594,
+        873
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0021.png": [
+    {
+      "box": [
+        40,
+        7,
+        638,
+        863
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        691,
+        11,
+        1546,
+        889
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0022.png": [
+    {
+      "box": [
+        15,
+        8,
+        987,
+        874
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1037,
+        0,
+        1503,
+        833
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1457,
+        146,
+        1857,
+        812
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0023.png": [
+    {
+      "box": [
+        38,
+        19,
+        468,
+        819
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        565,
+        11,
+        1183,
+        827
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0024.png": [
+    {
+      "box": [
+        6,
+        6,
+        573,
+        830
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        631,
+        4,
+        1329,
+        833
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0025.png": [
+    {
+      "box": [
+        11,
+        22,
+        369,
+        610
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        401,
+        170,
+        682,
+        625
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        821,
+        19,
+        1245,
+        587
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0026.png": [
+    {
+      "box": [
+        45,
+        64,
+        362,
+        688
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        419,
+        41,
+        792,
+        696
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        884,
+        93,
+        1254,
+        625
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0027.png": [
+    {
+      "box": [
+        135,
+        101,
+        491,
+        741
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        568,
+        83,
+        871,
+        676
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0028.png": [
+    {
+      "box": [
+        72,
+        44,
+        353,
+        602
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        647,
+        168,
+        878,
+        572
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0029.png": [
+    {
+      "box": [
+        41,
+        16,
+        767,
+        774
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        897,
+        0,
+        1410,
+        819
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0030.png": [
+    {
+      "box": [
+        13,
+        25,
+        543,
+        758
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        630,
+        0,
+        1175,
+        716
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        1284,
+        0,
+        1880,
+        797
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0031.png": [
+    {
+      "box": [
+        178,
+        15,
+        581,
+        771
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0032.png": [
+    {
+      "box": [
+        30,
+        186,
+        272,
+        536
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        254,
+        89,
+        481,
+        563
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        901,
+        29,
+        1277,
+        583
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0033.png": [
+    {
+      "box": [
+        67,
+        19,
+        640,
+        677
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        782,
+        241,
+        1137,
+        698
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0034.png": [
+    {
+      "box": [
+        23,
+        60,
+        739,
+        670
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        858,
+        84,
+        1507,
+        707
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0035.png": [
+    {
+      "box": [
+        159,
+        94,
+        589,
+        611
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        631,
+        100,
+        1045,
+        662
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0036.png": [
+    {
+      "box": [
+        174,
+        70,
+        875,
+        838
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0037.png": [
+    {
+      "box": [
+        293,
+        59,
+        874,
+        517
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0038.png": [
+    {
+      "box": [
+        101,
+        22,
+        577,
+        621
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        700,
+        45,
+        1007,
+        672
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0039.png": [
+    {
+      "box": [
+        1,
+        52,
+        375,
+        494
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        494,
+        44,
+        633,
+        439
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        672,
+        96,
+        851,
+        436
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0040.png": [
+    {
+      "box": [
+        35,
+        67,
+        900,
+        718
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1066,
+        140,
+        1323,
+        828
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1354,
+        40,
+        1776,
+        812
+      ],
+      "ginkgo": true
+    }
+  ],
+  "streetview_0041.png": [
+    {
+      "box": [
+        25,
+        181,
+        326,
+        595
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        345,
+        215,
+        627,
+        604
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        648,
+        199,
+        814,
+        602
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        829,
+        257,
+        994,
+        604
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        996,
+        58,
+        1204,
+        605
+      ],
+      "ginkgo": false
+    },
+    {
+      "box": [
+        1222,
+        27,
+        1481,
+        605
+      ],
+      "ginkgo": false
+    }
+  ],
+  "streetview_0042.png": [
+    {
+      "box": [
+        74,
+        176,
+        295,
+        659
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        386,
+        261,
+        599,
+        633
+      ],
+      "ginkgo": true
+    },
+    {
+      "box": [
+        647,
+        294,
+        859,
+        628
+      ],
+      "ginkgo": true
+    }
+  ]
+}
